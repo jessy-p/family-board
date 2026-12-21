@@ -1,0 +1,8 @@
+node_modules
+.next
+.vercel
+.env*.local
+.script-secret
+*.png
+!docs/*.png
+kindle/familyboard/config.sh

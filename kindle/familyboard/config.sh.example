@@ -1,0 +1,5 @@
+# Generated at install time — contains the board's private key.
+SCREEN_URL="https://YOUR-APP.vercel.app/api/screen?k=BOARD_KEY"
+BOARD_URL="https://YOUR-APP.vercel.app/board?k=BOARD_KEY"
+INTERVAL=1800            # seconds between updates while asleep (1800 = 30 min)
+OPEN_BOARD_ON_WAKE=1     # 1 = pressing power opens the tickable board

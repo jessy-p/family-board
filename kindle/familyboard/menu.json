@@ -1,0 +1,14 @@
+{
+	"items": [
+	{
+		"name": "Family Board",
+		"priority": -999,
+		"items": [
+			{ "name": "Show board now", "priority": 1, "action": "bin/show.sh", "exitmenu": true },
+			{ "name": "Open tickable board", "priority": 2, "action": "bin/open.sh", "exitmenu": true },
+			{ "name": "Start screensaver mode", "priority": 3, "action": "bin/start.sh", "exitmenu": true },
+			{ "name": "Stop screensaver mode", "priority": 4, "action": "bin/stop.sh", "exitmenu": true }
+		]
+	}
+	]
+}
